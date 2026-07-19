@@ -22,7 +22,7 @@ This project is designed to demonstrate SQL skills and techniques typically used
 ```sql
 CREATE DATABASE `milandb1`;
 
-CREATE TABLE retail_sales
+CREATE TABLE sql_pro
 (
     transactions_id INT PRIMARY KEY,
     sale_date DATE,	
